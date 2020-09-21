@@ -1,23 +1,23 @@
 
 
 
-# Songs
+# songs
 
 | Column Name | Data Type | Details               |
 |-------------|----------:|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
 | track       | string    | not null              |
-| artist_id   | integer   | not null              |
-| uploader_id | integer   | not null              |
-| album_id    | integer   | not null              |
+| artist_id   | integer   | not null, indexed     |
+| uploader_id | integer   | not null, indexed     |
+| playlist_id | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
+playlist_id references playlists
+uploader id references users
 
-belongs to uploader_id and artist_id (referencing users)
-
-album_id references albums
+belongs to uploader_id and artist_id (referencing users
 has many likes, 
          comments
 
@@ -26,7 +26,7 @@ has many likes,
 
 ***
 
-# Albums
+# playlists
 
 | Column Name | Data Type | Details               |
 |-------------|----------:|-----------------------|
@@ -46,24 +46,27 @@ has many songs,
 ***
 
 
-# Users
+# users
 
-| Column Name | Data Type | Details               |
-|-------------|----------:|-----------------------|
-| id          | integer   | not null, primary key |
-| username    | string    | not null, unique true |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| Column Name    | Data Type | Details               |
+|-------------   |----------:|-----------------------|
+| id             | integer   | not null, primary key |
+| username       | string    | not null, unique true |
+| email          | string    | not null, unique true |
+| created_at     | datetime  | not null              |
+| updated_at     | datetime  | not null              |
+| session_token  | string    | not null, unique true |
+| password_digest| string    | not null              |
 
-has many authored_songs, 
-         uploaded_songs,
+has many uploaded_songs,
          liked_songs,
          comments
 
 
 ***
-
-# Likes
+***
+# Bonus
+# likes
 
 | Column Name | Data Type | Details                                |
 |-------------|----------:|----------------------------------------|
@@ -73,6 +76,9 @@ has many authored_songs,
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
 
+user_id references users
+song_id references songs
+
 belongs to user,
            song
 
@@ -80,14 +86,14 @@ belongs to user,
 ***
 
 
-# Comments
+# comments
 
 | Column Name | Data Type | Details               |
 |-------------|----------:|-----------------------|
 | id          | integer   | not null, primary key |
 | body        | string    | not null              |
-| user_id     | int       | not null              |
-| song_id     | int       | not null              |
+| user_id     | int       | not null, indexed     |
+| song_id     | int       | not null, indexed     |
 | parent_id   | int       |                       |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |

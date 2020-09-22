@@ -6,8 +6,8 @@
 | Column Name | Data Type | Details               |
 |-------------|----------:|-----------------------|
 | id          | integer   | not null, primary key |
-| title       | string    | not null              |
-| track       | string    | not null              |
+| title       | string    | not null, indexed     |
+| track_url   | string    | not null              |
 | artist_id   | integer   | not null, indexed     |
 | uploader_id | integer   | not null, indexed     |
 | playlist_id | integer   | not null, indexed     |
@@ -31,7 +31,7 @@ has many likes,
 | Column Name | Data Type | Details               |
 |-------------|----------:|-----------------------|
 | id          | integer   | not null, primary key |
-| title       | string    | not null              |
+| title       | string    | not null, indexed     |
 | date        | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |

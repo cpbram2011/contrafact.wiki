@@ -17,7 +17,7 @@
 playlist_id references playlists
 uploader id references users
 
-belongs to uploader_id and artist_id (referencing users
+belongs to uploader_id (referencing users
 has many likes, 
          comments
 

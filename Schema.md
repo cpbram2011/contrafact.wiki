@@ -8,7 +8,7 @@
 | id          | integer   | not null, primary key |
 | title       | string    | not null, indexed     |
 | track_url   | string    | not null              |
-| artist_id   | integer   | not null, indexed     |
+| artist      | string    | not null, indexed     |
 | uploader_id | integer   | not null, indexed     |
 | playlist_id | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
@@ -32,11 +32,11 @@ has many likes,
 |-------------|----------:|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null, indexed     |
-| date        | string    | not null              |
+| author_id   | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-has one artist
+has one author
 
 has many songs,
          likes,

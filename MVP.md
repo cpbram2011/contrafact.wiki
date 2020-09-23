@@ -10,10 +10,11 @@
 ## 3. Songs (9/24/2020, 2 days)
     - User can create and delete their songs
     - User can edit song details
-    - User can view song index
+    - Anyone can view song index
+    - Anyone can search songs or playlists
 
 ## 4. Playback (9/26/2020, 2 days)
-        - User can play, scrub, and skip tracks
+        - Anyone can play, scrub, and skip tracks
         - Songs with continue playing during site navigation
 
 ## 5. Playlists (9/28/2020, 2 days)

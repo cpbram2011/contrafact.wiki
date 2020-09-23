@@ -12,10 +12,28 @@ Sample State
                 name: "Sonatina in A min",
                 url: "http://asdf...",
                 artistId: 13,
-                playlistId: 42,
+                playlistId: [34, 32, 4],
                 likerIds: [14,32],
-                commenterIds: []
-            },...
+                commentIds: []
+            },
+             2: {
+                id: 2,
+                name: "Sonatina in B Maj",
+                url: "http://bsdf...",
+                artistId: 7,
+                playlistId: [4],
+                likerIds: [50],
+                commentIds: [32, 34, 37, 42, 80]
+            },
+             3: {
+                id: 3,
+                name: "Sonatina in C Lyd",
+                url: "http://csdf...",
+                artistId: 88,
+                playlistId: [],
+                likerIds: [5],
+                commentIds: [123]
+            }, ...
         }
 
         playlist:{
@@ -30,7 +48,9 @@ Sample State
             13: {
                 id: 13,
                 username: "billseven8",
+                email: 'piamonman@yahool.com',
                 songIds: [1,4],
+                playlistIds; : [3],
                 commentIds: [],
                 likedSongIds: [34,202,3,1,55]
             },...
@@ -40,6 +60,7 @@ Sample State
             1: {
                 id: 1,
                 body: "lorem ip",
+                songId: 3,
                 authorId: 1,
                 parentId: 0,
             }

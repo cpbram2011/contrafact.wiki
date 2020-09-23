@@ -2,8 +2,9 @@
 
 * Root
   * App
+    * Welcome
     * NavBar
-    * MainContent?
+    * MainContent
     * Footer
 
 
@@ -13,14 +14,17 @@
 
 * /
   * splash
+  * search
+
 * /login
   * SessionForm
 * /signup
   * SessionForm
 
-* /feed
+* /discover
   * SongIndex
     * SongItem
+  * 
 
 * /users/:userId
   * ProfileComponent

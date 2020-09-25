@@ -4,7 +4,6 @@
 
 ## 2. User account: create & login (9/22/2020, 2 days)
     - User can create an account, sign in, and sign out
-    - Certain features require logged in User
     - Demo user available to test site functionality
 
 ## 3. Songs (9/24/2020, 2 days)
@@ -16,6 +15,7 @@
 ## 4. Playback (9/26/2020, 2 days)
         - Anyone can play, scrub, and skip tracks
         - Songs with continue playing during site navigation
+        - Users can create playlists/upload songs
 
 ## 5. Playlists (9/28/2020, 2 days)
     - User can create and delete their albums

@@ -16,7 +16,8 @@
 
 uploader id references users
 
-belongs to uploader_id (referencing users
+belongs to uploader_id (referencing users)
+
 has many likes, 
          comments
 
@@ -44,7 +45,7 @@ Joins table for songs and playlists
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-has one author
+belongs to author
 
 has many songs,
          likes,
@@ -88,8 +89,8 @@ user_id references users
 song_id references songs
 
 belongs to user,
-           song
-
+           song,
+           
 
 ***
 
@@ -111,3 +112,4 @@ belongs to user,
            (parent comment)
 
 has many child comments
+

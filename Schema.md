@@ -10,19 +10,27 @@
 | track_url   | string    | not null              |
 | artist      | string    | not null, indexed     |
 | uploader_id | integer   | not null, indexed     |
-| playlist_id | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-playlist_id references playlists
+
 uploader id references users
 
 belongs to uploader_id (referencing users
 has many likes, 
          comments
 
+***
 
+# playsongs
 
+| Column Name | Data Type | Details               |
+|-------------|----------:|-----------------------|
+| id          | integer   | not null, primary key |
+| playlist_id | integer   | not null, indexed     |
+| song_id     | integer   | not null, indexed     |
+
+Joins table for songs and playlists
 
 ***
 
@@ -48,15 +56,15 @@ has many songs,
 
 # users
 
-| Column Name    | Data Type | Details               |
-|-------------   |----------:|-----------------------|
-| id             | integer   | not null, primary key |
-| username       | string    | not null, unique true |
-| email          | string    | not null, unique true |
-| created_at     | datetime  | not null              |
-| updated_at     | datetime  | not null              |
-| session_token  | string    | not null, unique true |
-| password_digest| string    | not null              |
+| Column Name    | Data Type | Details                        |
+|-------------   |----------:|--------------------------------|
+| id             | integer   | not null, primary key          |
+| username       | string    | not null, indexed, unique true |
+| email          | string    | not null, indexed, unique true |
+| created_at     | datetime  | not null                       |
+| updated_at     | datetime  | not null                       |
+| session_token  | string    | not null, indexed, unique true |
+| password_digest| string    | not null                       |
 
 has many uploaded_songs,
          liked_songs,

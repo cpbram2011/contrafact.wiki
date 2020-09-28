@@ -11,7 +11,7 @@ Sample State
                 id: 1,
                 name: "Sonatina in A min",
                 url: "http://asdf...",
-                artistId: 13,
+                artist: 'Federico Torroba',
                 playlistId: [34, 32, 4],
                 likerIds: [14,32],
                 commentIds: []
@@ -20,7 +20,7 @@ Sample State
                 id: 2,
                 name: "Sonatina in B Maj",
                 url: "http://bsdf...",
-                artistId: 7,
+                artist: 'Francis Tortellini',
                 playlistId: [4],
                 likerIds: [50],
                 commentIds: [32, 34, 37, 42, 80]
@@ -30,7 +30,7 @@ Sample State
                 name: "Sonatina in C Lyd",
                 url: "http://csdf...",
                 artistId: 88,
-                playlistId: [],
+                playlistId: 'Frank Furt',
                 likerIds: [5],
                 commentIds: [123]
             }, ...

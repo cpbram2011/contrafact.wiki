@@ -7,7 +7,6 @@
 |-------------|----------:|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null, indexed     |
-| track_url   | string    | not null              |
 | artist      | string    | not null, indexed     |
 | uploader_id | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
@@ -21,6 +20,8 @@ belongs to uploader_id (referencing users)
 has many likes, 
          comments
 
+foreign key: uploader_id
+
 ***
 
 # playsongs
@@ -32,7 +33,7 @@ has many likes,
 | song_id     | integer   | not null, indexed     |
 
 Joins table for songs and playlists
-
+foreign keys: playlist_id, song_id
 ***
 
 # playlists
@@ -51,7 +52,7 @@ has many songs,
          likes,
          comments
          
-
+foreign key: author_id
 ***
 
 

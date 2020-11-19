@@ -10,7 +10,6 @@
     - User can create and delete their songs
     - User can edit song details
     - Anyone can view song index
-    - Anyone can search songs or playlists
 
 ## 4. Playback (9/26/2020, 2 days)
         - Anyone can play, scrub, and skip tracks
